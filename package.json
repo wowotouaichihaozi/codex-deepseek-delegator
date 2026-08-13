@@ -1,0 +1,16 @@
+{
+  "name": "codex-deepseek-delegator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Unofficial bridge to delegate Codex coding tasks to the local DeepSeek Harness — 打通 Codex 与 DeepSeek Harness 的非官方桥梁。Not affiliated with OpenAI or DeepSeek.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node tests/run_tests.mjs"
+  },
+  "devDependencies": {
+    "ws": "^8.21.3"
+  }
+}

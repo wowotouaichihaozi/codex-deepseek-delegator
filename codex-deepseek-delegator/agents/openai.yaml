@@ -1,0 +1,7 @@
+interface:
+  display_name: "DeepSeek Harness Delegator"
+  short_description: "Delegate visible tasks and resume Codex automatically — 委派可见任务，完成后自动唤醒 Codex"
+  default_prompt: "Use $codex-deepseek-delegator to send this planned task to DeepSeek Harness for the absolute project path I provide, then resume this Codex task for review when it finishes."
+
+policy:
+  allow_implicit_invocation: false
